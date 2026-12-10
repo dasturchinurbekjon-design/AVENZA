@@ -1,4 +1,12 @@
-npm create vite@latest foodee-menu -- --template react
-cd foodee-menu
-npm install
-npm install lucide-react
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodee — Onlayn Menyu</title>
+  </head>
+  <body style="margin:0; background:#f8f7fc;">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
